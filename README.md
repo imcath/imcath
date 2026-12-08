@@ -1,1 +1,2 @@
-<img width="350" height="400" alt="Untitled1_20260829054530" src="https://github.com/user-attachments/assets/c2f79a7a-6a5a-48ad-8fe8-9fea3204cf05" />
+<img width="1536" height="864" alt="StarRail_Image_1795023942" src="https://github.com/user-attachments/assets/39757b1d-0e33-4144-8049-f93ec926ba66" />
+
